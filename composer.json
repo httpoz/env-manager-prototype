@@ -1,6 +1,6 @@
 {
     "require": {
-        "symfony/yaml": "^4.0",
+        "symfony/yaml": "^5.4",
         "vlucas/phpdotenv": "^2.4"
     }
 }
